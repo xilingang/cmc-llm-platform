@@ -1,23 +1,27 @@
 """
-CMC LLM Platform - ML Models Integration Module
-Integrated from GitHub open-source models
+CMC LLM Platform - 完整模块集成
 """
 
-__version__ = "2.0.0"
-__all__ = [
-    "molecule_recognition",
-    "impurity_prediction", 
-    "retention_time_prediction",
-    "analytical_method_design",
-    "doe_optimization",
-    "synthesis_planning",
-    "cmc_registration"
-]
+__version__ = "1.0.0"
 
-def get_platform_info():
-    return {
-        "name": "CMC LLM Platform",
-        "version": "2.0.0",
-        "status": "active",
-        "capabilities": __all__
-    }
+# 分子识别
+from .molecule_recognition import MoleculeRecognitionEngine
+# 杂质预测
+from .impurity_prediction import ReactionPredictorEngine
+# 保留时间预测
+from .retention_time_prediction import RetentionTimeEngine
+# DOE设计
+from .doe_design import DOEEngine
+# 合成规划
+from .synthesis_planning import SynthesisEngine
+# 注册资料
+from .cmc_knowledge import CMCRegistryGenerator
+
+__all__ = [
+    "MoleculeRecognitionEngine",
+    "ReactionPredictorEngine", 
+    "RetentionTimeEngine",
+    "DOEEngine",
+    "SynthesisEngine",
+    "CMCRegistryGenerator"
+]
