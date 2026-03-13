@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-03-13T13:58:57.358081",
+  "total_repos": 3,
+  "repositories": [
+    {
+      "name": "RDKit",
+      "category": "molecule_recognition",
+      "stars": 3338,
+      "forks": 987,
+      "description": "The official sources for the RDKit library",
+      "language": "HTML",
+      "url": "https://github.com/rdkit/rdkit",
+      "learned_at": "2026-03-13T13:58:53.055567"
+    },
+    {
+      "name": "DeepChem",
+      "category": "molecule_recognition",
+      "stars": 6593,
+      "forks": 2137,
+      "description": "Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry, Materials Science and Biology",
+      "language": "Python",
+      "url": "https://github.com/deepchem/deepchem",
+      "learned_at": "2026-03-13T13:58:54.152998"
+    },
+    {
+      "name": "ChemProp",
+      "category": "molecule_recognition",
+      "stars": 2289,
+      "forks": 723,
+      "description": "Message Passing Neural Networks for Molecule Property Prediction",
+      "language": "Python",
+      "url": "https://github.com/chemprop/chemprop",
+      "learned_at": "2026-03-13T13:58:55.276564"
+    }
+  ],
+  "status": "LEARNED_VIA_API"
+}

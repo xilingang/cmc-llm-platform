@@ -1,0 +1,15 @@
+{
+  "skill_id": "com.cmc-llm.pharmaceutical-research",
+  "skill_name": "CMC LLM Platform",
+  "handler_url": "http://localhost:8000",
+  "health_check_url": "http://localhost:8000/health",
+  "ui_url": "http://localhost:3000",
+  "capabilities": [
+    {"name": "process_design", "description": "工艺设计 | Process Design"},
+    {"name": "analytical_methods", "description": "分析方法 | Analytical Methods"},
+    {"name": "quality_control", "description": "质量控制 | Quality Control"},
+    {"name": "structure_recognition", "description": "化学结构识别"},
+    {"name": "impurity_prediction", "description": "杂质预测"},
+    {"name": "registry_generation", "description": "注册资料生成"}
+  ]
+}
